@@ -1,0 +1,5 @@
+{
+  "name": "Fluxo de Caixa Mensal",
+  "description": "An automated monthly cash flow spreadsheet for tracking income, expenses, and calculating balances with dynamic visual feedback based on financial health.",
+  "requestFramePermissions": []
+}
